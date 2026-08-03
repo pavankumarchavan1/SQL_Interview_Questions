@@ -1,3 +1,5 @@
+-- Given a table find the consecutive seats in a cinema hall.
+
 select * from 1_cinemas_tbl;
 
 INSERT INTO 1_cinemas_tbl VALUES (1, 1);
